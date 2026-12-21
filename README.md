@@ -3,7 +3,7 @@
 A redesigned work-tracker screen for a video and social-media production studio.
 It shows 50 jobs for 5 clients and makes the late and stuck ones impossible to miss.
 
-**Live link:** https://github.com/Abhayv273/wyrd-all-work-assignment.git
+**Live link:** https://wyrd-all-work-frontend-assignment.vercel.app/
 
 
 **Code:** https://github.com/Abhayv273/wyrd-all-work-assignment.git
